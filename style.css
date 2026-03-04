@@ -1,0 +1,42 @@
+body{
+font-family:Arial;
+margin:40px;
+background:#f4f4f4;
+}
+
+h2{
+color:#333;
+}
+
+form{
+margin-bottom:20px;
+}
+
+input,textarea{
+display:block;
+margin:10px 0;
+padding:10px;
+width:300px;
+}
+
+button{
+padding:10px 20px;
+background:#007bff;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+table{
+border-collapse:collapse;
+margin-top:20px;
+}
+
+table,th,td{
+border:1px solid black;
+padding:10px;
+}
+
+th{
+background:#ddd;
+}
